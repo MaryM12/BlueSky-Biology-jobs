@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-11-28T19:03:14.000Z",
- "last_timestamp": "2026-11-28T18:54:23.177852470Z",
+ "updated_at": "2026-11-28T22:58:16.000Z",
+ "last_timestamp": "2026-11-28T22:49:10.348297071Z",
  "pending": [],
  "queue": [],
  "sent": [
@@ -3188,6 +3188,48 @@
    "title": "cosmossn.bsky.social|funded m s ph d position in weed genetics ecophysiology",
    "text": "Funded M.S. / Ph.D. Position in Weed Genetics & Ecophysiology Oklahoma State University | Stillwater, Oklahoma Tag a prospective PhD student, researcher or colleague who might be interested.",
    "sent_at": "2026-11-28T19:03:14.000Z"
+  },
+  {
+   "uri": "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fponeede2p",
+   "app_url": "tenuretracker.info/l/zCB9zeOi/r2-i-neurodegenerative-diseases-lab",
+   "title": "tenuretracker.bsky.social|postdoc role in neurodegeneration research",
+   "text": "Extract: Postdoc role in neurodegeneration research, focusing on Parkinson’s disease using rodent models and neurochemical mechanisms. Requires PhD in Neuroscience, 5+ years experience, and expertise in animal experimentation. Institut de Recerca Hospital Universitari Vall d'Hebron is hiring: #postdoc #neuroscience",
+   "sent_at": "2026-11-28T22:58:16.000Z"
+  },
+  {
+   "uri": "at://did:plc:zkedq2pjr7lcizawxkhto32a/app.bsky.feed.post/3n3fnlxgdn22y",
+   "app_url": "ubc.wd10.myworkdayjobs.com/en-US/ubcfacultyjobs/job/UBC-Okanagan-Campus---Kelowna-BC-Canada/Postdoctoral-Research-Fellow-in-Therapeutic-Protein-Production_JR26808",
+   "title": "chenxinli2.bsky.social|postdoctoral research fellow in therapeutic protein production",
+   "text": "Postdoctoral Research Fellow in Therapeutic Protein Production UBC Okanagan Campus - Kelowna, BC, Canada #PlantSciJobs",
+   "sent_at": "2026-11-28T22:58:16.000Z"
+  },
+  {
+   "uri": "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fn6aqzoo2z",
+   "app_url": "tenuretracker.info/l/ToN3vuxt/postdoctoral-research-fellow-nims",
+   "title": "tenuretracker.bsky.social|postdoctoral position in nucleic acid delivery technologies using peptides and synthetic polymers for organelle targeting via material design and cell culture experiments",
+   "text": "Extract: Postdoctoral position in nucleic acid delivery technologies using peptides and synthetic polymers for organelle targeting via material design and cell culture experiments. National Institute for Materials Science (NIMS) is hiring: #postdoc #chemsky #biology",
+   "sent_at": "2026-11-28T22:58:16.000Z"
+  },
+  {
+   "uri": "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fkdir2di2e",
+   "app_url": "tenuretracker.info/l/VERCIQkc/research-associate-ref-pd-26-22",
+   "title": null,
+   "text": "Institut de Recerca Biomedica Barcelona is hiring: #postdoc #biology #cryoelectronmicroscopy",
+   "sent_at": "2026-11-28T22:58:16.000Z"
+  },
+  {
+   "uri": "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fquzt5r42u",
+   "app_url": "tenuretracker.info/l/gS1yfABT/postdoctoral-researcher-2026dilifrua125",
+   "title": "tenuretracker.bsky.social|postdoctoral position in midalab at uab for early career researchers to develop mr spectroscopy and ml pipelines for non invasive brain tumour diagnosis especially gliomas",
+   "text": "Job ID: 2026DILIFRUA125 Extract: Postdoctoral position in MIDAlab at UAB for early-career researchers to develop MR spectroscopy and ML pipelines for non-invasive brain tumour diagnosis, especially gliomas. Universitat Autonoma de Barcelona is hiring: #postdoc #biology #machinelearning",
+   "sent_at": "2026-11-28T22:58:16.000Z"
+  },
+  {
+   "uri": "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fnyyzf4b2s",
+   "app_url": "tenuretracker.info/l/9xHAxdgy/post-doctoral-research-associate",
+   "title": "tenuretracker.bsky.social|post doctoral research associate",
+   "text": "The University of Western Australia is hiring: #postdoc #genomics #machinelearning",
+   "sent_at": "2026-11-28T22:58:16.000Z"
   }
  ],
  "seen_uris": [
@@ -10165,6 +10207,60 @@
   "at://did:plc:xhiq72a52dykanpfe7fm5e5m/app.bsky.feed.post/3n3f3k2deus2g",
   "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3f46xbq4y2y",
   "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fbtpedhm2d",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fefxfqhi2p"
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fefxfqhi2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3ffncdf5z2c",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fponeede2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fpyi6zvq2f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fpon5cu62f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fg3lyzbk2z",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fn6aqzoo2z",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fj2ewfab2x",
+  "at://did:plc:ydccmfvxrmhofxbud474cwnf/app.bsky.feed.post/3n3fjzwqowg2e",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fqgpeqg62d",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3ffarl5yt2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3ffarrqxk2p",
+  "at://did:plc:fzdxacqjkqcx225rav7565xc/app.bsky.feed.post/3n3fidettrs2g",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fnyyzf4b2s",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3flmndxq42p",
+  "at://did:plc:wr52stidemg2b6vxy4vocjgz/app.bsky.feed.post/3n3fnr32gd22h",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fjioiuqe2p",
+  "at://did:plc:7jptrwqu4anmnaedtnsnl2vy/app.bsky.feed.post/3n3ffag4zou27",
+  "at://did:plc:sevpcra3rjb5r4lqshctkf4k/app.bsky.feed.post/3n3fglpsauc2q",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fquzt5r42u",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fhcwvfrv2c",
+  "at://did:plc:3gz7bm6wvrk6ffgleozxxi6r/app.bsky.feed.post/3n3ff7uitsc2c",
+  "at://did:plc:zkedq2pjr7lcizawxkhto32a/app.bsky.feed.post/3n3fnlxgdn22y",
+  "at://did:plc:xk36e7xxxlpbi42pmav4keg3/app.bsky.feed.post/3n3fpadtny722",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fmfo6ask2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3flz5w6d52p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3ffncoblx2y",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fmtxtwzt2u",
+  "at://did:plc:hfp3die5v5ojjt3bdm2luips/app.bsky.feed.post/3n3fqfc7xqk2f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fn6ajy2s2p",
+  "at://did:plc:wbrnpfl7uqepxav4cuvvqzto/app.bsky.feed.post/3n3fgapthok24",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fnmhxtbu2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fkdir2di2e",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3frjv7g5m2u",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fpade2c62p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fi7kddyl2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fgwgodlh2f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fquzi63e2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fhranbe42c",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fry4row22e",
+  "at://did:plc:fnwbcsnkl2tzjwslw2xa7obt/app.bsky.feed.post/3n3flsaywak2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fotsv47i2c",
+  "at://did:plc:yoqbdkzhkjqz3vt4v4obfdqb/app.bsky.feed.post/3n3fjsnx7pc2l",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fqgp5vop2p",
+  "at://did:plc:dfqtog6pqxcxadmxvkwvwkfu/app.bsky.feed.post/3n3fqw74rlc26",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fpyihpgo2f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fmfoesrc2p",
+  "at://did:plc:wbrnpfl7uqepxav4cuvvqzto/app.bsky.feed.post/3n3fi2f3skk2s",
+  "at://did:plc:rqlzvqpxfdzz4uioyvu2aahu/app.bsky.feed.post/3n3ffaev5ke2o",
+  "at://did:plc:kkie2oc5v5iddqtygkxpz5gc/app.bsky.feed.post/3n3fl2wiulh2l",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fgwgdj3m2f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fim2uw7s2z",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3flz5pof22x",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3flmn5ioy2s",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3fgi4kji22c"
  ]
 }
