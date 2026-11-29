@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T19:31:02.000Z",
- "last_timestamp": "2026-11-29T19:18:44.236792265Z",
+ "updated_at": "2026-11-29T23:17:13.000Z",
+ "last_timestamp": "2026-11-29T23:07:49.166653134Z",
  "pending": [],
  "queue": [],
  "sent": [
@@ -3356,6 +3356,41 @@
    "title": null,
    "text": "2/ Mail your CV (maximum 2 pages) and cover letter to hr@chrfbd.org by December 10, 2026. More details: Assistant Scientist / Postdoctoral Fellow (Wet Lab): Assistant Scientist / Postdoctoral Fellow (Bioinformatics):",
    "sent_at": "2026-11-29T19:31:02.000Z"
+  },
+  {
+   "uri": "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3ibdz6vrx2p",
+   "app_url": "tenuretracker.info/l/JNsAkfyY/research-associate-logo",
+   "title": null,
+   "text": "The University of Sydney (USYD) is hiring: #postdoc #engineering #neuroscience",
+   "sent_at": "2026-11-29T23:17:13.000Z"
+  },
+  {
+   "uri": "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i7mlffmk2s",
+   "app_url": "tenuretracker.info/l/Vv5nigXW/postdoc-in-liquid-cell-electron-microscopy-of-bacterial-adhesion-dtu-nanolab-dtu",
+   "title": "tenuretracker.bsky.social|postdoc in liquid cell electron microscopy of bacterial adhesion",
+   "text": "Technical University of Denmark is hiring: #postdoc #biology #bacterialadhesion",
+   "sent_at": "2026-11-29T23:17:13.000Z"
+  },
+  {
+   "uri": "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3hzcsegp72b",
+   "app_url": "tenuretracker.info/l/aVZv7g4d/research-associate-ex-vivo-cancer-job-details-university-of-sheffield",
+   "title": "tenuretracker.bsky.social|research associate ex vivo cancer",
+   "text": "The University of Sheffield is hiring: #postdoc #cancerresearch #exvivocancermodels",
+   "sent_at": "2026-11-29T23:17:13.000Z"
+  },
+  {
+   "uri": "at://did:plc:ekii7dn5n53thsvsmzcengi4/app.bsky.feed.post/3n3hy2afwqc2w",
+   "app_url": null,
+   "title": "csebr.bsky.social|phd and postdoc position",
+   "text": "PhD and PostDoc position available! Are you interested in detection of phytohormones using cutting-edge conductive molecularly imprinted polymers? See more below.",
+   "sent_at": "2026-11-29T23:17:13.000Z"
+  },
+  {
+   "uri": "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i2k66sfd2f",
+   "app_url": "tenuretracker.info/l/FTPvBlSx/wissenschaftlicher-mitarbeiter-fur-das-projekt-proma-in-der-forschungsstelle-der",
+   "title": "tenuretracker.bsky.social|phd position in parasite immunology",
+   "text": "Job ID: 14198 Extract: PhD position in Parasite Immunology at University Hospital Erlangen. Focus on host-pathogen interactions using mouse models of gastrointestinal helminth infections. 36-month contract starting July 1, 2027. Universitatsklinikum Erlangen is hiring: #phd #biology #immunology",
+   "sent_at": "2026-11-29T23:17:13.000Z"
   }
  ],
  "seen_uris": [
@@ -10601,6 +10636,46 @@
   "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3hjp7gemo2c",
   "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3htfb4zrl2p",
   "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3hua3fhzd2s",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3hlzccdyn2s"
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3hlzccdyn2s",
+  "at://did:plc:ekii7dn5n53thsvsmzcengi4/app.bsky.feed.post/3n3hy2afwqc2w",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3hzcsegp72b",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i6rqwu5f2c",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i7mlffmk2s",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i2yh3x3n2f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3id3uclcc22",
+  "at://did:plc:ydccmfvxrmhofxbud474cwnf/app.bsky.feed.post/3n3i3ktnzvz2l",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3hzr43kly2p",
+  "at://did:plc:mv7zcj6oglztfak3655yfgpi/app.bsky.feed.post/3n3i6a3vvss2l",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3icpe6qxm2y",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i5gwcwhe2c",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3idieyh422o",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i6dhr5oq2e",
+  "at://did:plc:w2ww6zd4wkaw4zl6xf63hzmt/app.bsky.feed.post/3n3iavtcyks2l",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i7a2sbpc2s",
+  "at://did:plc:w2ww6zd4wkaw4zl6xf63hzmt/app.bsky.feed.post/3n3iauesiq22l",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3iavpojpg2b",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3ia2vd5j22d",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3iavpi5ik2s",
+  "at://did:plc:qkz2y6nnfeod7ux4xukps5z7/app.bsky.feed.post/3n3iapui2w226",
+  "at://did:plc:w2ww6zd4wkaw4zl6xf63hzmt/app.bsky.feed.post/3n3iargf73g2l",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3ibdz6vrx2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i5v5ggr52b",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3hyg6ya5i2c",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i2k5titi2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3iaj6vh7s2d",
+  "at://did:plc:6q6ir4aemfbmfcj5q5vecqjc/app.bsky.feed.post/3n3i2yob4r22v",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i2k66sfd2f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3iaj73smc2f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3ia2voktj2p",
+  "at://did:plc:mv7zcj6oglztfak3655yfgpi/app.bsky.feed.post/3n3i6kvicxc2l",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3icpdsyo22p",
+  "at://did:plc:xk36e7xxxlpbi42pmav4keg3/app.bsky.feed.post/3n3i4e3mozi2o",
+  "at://did:plc:w2ww6zd4wkaw4zl6xf63hzmt/app.bsky.feed.post/3n3iax3ln242e",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3i6dhgeyn2b",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3ibulytnj2p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3id3unns22c",
+  "at://did:plc:ydccmfvxrmhofxbud474cwnf/app.bsky.feed.post/3n3i2rsif3i25",
+  "at://did:plc:zphjwcpvkqqefu4z7atzh2u5/app.bsky.feed.post/3n3hxih5e322x",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n3idiemq4222"
  ]
 }
