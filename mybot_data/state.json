@@ -1,17 +1,10 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T20:59:45.000Z",
- "last_timestamp": "2026-12-12T20:35:10.037Z",
+ "updated_at": "2026-12-13T03:04:21.000Z",
+ "last_timestamp": "2026-12-13T02:55:24.785738863Z",
  "pending": [],
  "queue": [],
  "sent": [
-  {
-   "uri": "at://did:plc:7rhirb2l5jussvrikatczw4d/app.bsky.feed.post/3n2nrubvoio2k",
-   "app_url": "www.academictransfer.com/365736",
-   "title": "academictransfer.bsky.social|phd position visualization and comparison of pangenomes",
-   "text": "PhD position: Visualization and comparison of pangenomes @werkenbijwur",
-   "sent_at": "2026-11-19T14:52:58.000Z"
-  },
   {
    "uri": "at://did:plc:nflxcxvkzu4r7mblp6kdjk7b/app.bsky.feed.post/3n2olwbdsmc2w",
    "app_url": "neurogenesis-lab.org/",
@@ -4204,29 +4197,16 @@
    "title": null,
    "text": "Huge milestone for the DocSchool! 🎉 Our @fwf-at.bsky.social doc.funds project AgriFuture has been approved, with 13 fully funded #PhD positions at @bokuvienna.bsky.social starting in 2027. 🚀 Thanks to everyone involved! #PhDpositions #Agriculture #PlantGenomics #AnimalGenomics",
    "sent_at": "2026-12-12T20:59:45.000Z"
+  },
+  {
+   "uri": "at://did:plc:dgn7z5kcypk42lahvpr47jwx/app.bsky.feed.post/3n4jf5hebbq2h",
+   "app_url": "jobrxiv.org/job/university-of-british-columbia-27778-postdoctoral-research-fellow-in-cannabis-pathology-and-genetics",
+   "title": "jobrxiv.org|postdoctoral research fellow in cannabis pathology and genetics",
+   "text": "Postdoctoral Research Fellow in Cannabis Pathology and Genetics University of British Columbia See the full job description on jobRxiv: #ScienceJobs",
+   "sent_at": "2026-12-13T03:04:21.000Z"
   }
  ],
  "seen_uris": [
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2skza3xpj2x",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2skojd2sp2z",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2srpjsrng2i",
-  "at://did:plc:3vutckwoa5l4ufhngtnp35aq/app.bsky.feed.post/3n2smcgiii227",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2stw2zzy42j",
-  "at://did:plc:tllh4eurqy5tcdscuwiya6jq/app.bsky.feed.post/3n2rrwjoom22c",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2scijjed62a",
-  "at://did:plc:6vmuq5xqhpxkpklqpghl4new/app.bsky.feed.post/3n2rqm4rd7c2u",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2slfqtghg2f",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2snyevsja2i",
-  "at://did:plc:6vmuq5xqhpxkpklqpghl4new/app.bsky.feed.post/3n2rqloxz522u",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2sp3r6wlb2n",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2svfvvind2i",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2scu5whwo2f",
-  "at://did:plc:zi7i3jgrogakptvfoeerfr2q/app.bsky.feed.post/3n2shtea6rs2t",
-  "at://did:plc:sepe776xw2remiuhi6onz6qf/app.bsky.feed.post/3n2t23jy2c22b",
-  "at://did:plc:fuhvwnkuznh62xmvysurndd7/app.bsky.feed.post/3n2supodmfs2y",
-  "at://did:plc:wvy5nncrtz4at73aqaabtatd/app.bsky.feed.post/3n2sqhjhu4p2k",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2sbduwrja2i",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2ryvunr5y2i",
   "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2t3lmzkey2r",
   "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2s566gsx52i",
   "at://did:plc:ehgied2bxmrrrhho367wk3lp/app.bsky.feed.post/3n2rzmuwtq224",
@@ -12206,6 +12186,26 @@
   "at://did:plc:bdb6mpkg3hpmaye3mtp4w56m/app.bsky.feed.post/3n4igbnfp3s2a",
   "at://did:plc:yswikqxcy44fytjuyxrj2ufo/app.bsky.feed.post/3n2sj7izzp72l",
   "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4hku6k4zn2f",
-  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4hku6c35f2t"
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4hku6c35f2t",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4jf3rg2k624",
+  "at://did:plc:jbopvttj6tmoradsay7qkxj3/app.bsky.feed.post/3n4jcpha3qc2o",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4izaomntb2f",
+  "at://did:plc:pqpgv5lhh6ndec57yhq3k4sj/app.bsky.feed.post/3n2sr3ajh422q",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4jgbd53zv2z",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4jcshhhlc2c",
+  "at://did:plc:mjzqfsoajwde3xlmh5t54yvb/app.bsky.feed.post/3n4jdqzuan22c",
+  "at://did:plc:pm4wjsganxv6igo6cgbwgbo2/app.bsky.feed.post/3n4it5tnrhc2m",
+  "at://did:plc:mjzqfsoajwde3xlmh5t54yvb/app.bsky.feed.post/3n4j3g2zaks2c",
+  "at://did:plc:pqpgv5lhh6ndec57yhq3k4sj/app.bsky.feed.post/3n2sr3di7dc2q",
+  "at://did:plc:iwjcgn5pt2krm2lmav2mdcyz/app.bsky.feed.post/3n4jeyxtus22k",
+  "at://did:plc:dgn7z5kcypk42lahvpr47jwx/app.bsky.feed.post/3n4jf5hebbq2h",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2szrck2wk2r",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2stw3ak3c2y",
+  "at://did:plc:3ook77aetkuwoj4yejvnu3ek/app.bsky.feed.post/3n4j35jmgnk2v",
+  "at://did:plc:v2gu6u5f3jo7j6meobtji6ex/app.bsky.feed.post/3n4iwg3c7s22p",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4iy35372m27",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4iwxf6pdl23",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n4jdw7qona2f",
+  "at://did:plc:m2rhzyb4ihbylrrfy7hlsf3s/app.bsky.feed.post/3n2s6qjcr5l2n"
  ]
 }
